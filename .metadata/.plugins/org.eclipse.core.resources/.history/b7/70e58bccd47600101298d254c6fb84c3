@@ -1,0 +1,36 @@
+package com.kh.hw.member.controller;
+
+import com.kh.hw.member.model.vo.Member;
+
+public class MemberController{
+	int SIZE = 10;
+	Member[] m = new Member[SIZE];
+	
+	public int existMemberNum;
+	public boolean checkId (String input) {
+		return false;
+	}
+	public void insertMember(String id, String name, 
+						String password, String email,
+						String gender, int age) {
+	}
+	public String searchId(String id) {
+		return null;
+	}
+	public Member[] searchName(String name) {
+		return null;
+	}
+	public Member[] searchEmail(String email) {
+		return null;
+	}
+	public  Boolean updateName(String id, String email) {
+		return false;
+	}
+	public Boolean delete(String id) {
+		return false;
+	}
+	public void delete() {}
+	
+	public Member[] printAll;
+	
+}
